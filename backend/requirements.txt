@@ -1,0 +1,41 @@
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+
+# Data validation & config
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Data processing
+pandas==2.2.3
+numpy==1.26.4
+openpyxl==3.1.5
+
+# ML / Forecasting
+statsforecast==1.7.8
+prophet==1.1.6
+lightgbm==4.5.0
+scikit-learn==1.5.2
+statsmodels==0.14.4
+
+# Database (job store)
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+
+# SQL connectors
+psycopg2-binary==2.9.10
+pymysql==1.1.1
+snowflake-sqlalchemy==1.6.1
+google-cloud-bigquery==3.27.0
+redshift-connector==2.1.4
+
+# Logging
+structlog==24.4.0
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+httpx==0.28.1
+hypothesis==6.122.3
